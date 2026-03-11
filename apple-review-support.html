@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fasting - Intermittent Fasting & Sleep Tracker | App Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+            color: white;
+            padding: 40px 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            color: #f97316;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            margin-top: 20px;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            color: #f97316;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .contact-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .contact-info h3 {
+            color: #f97316;
+            margin-bottom: 10px;
+        }
+
+        .contact-info p {
+            margin-bottom: 5px;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .privacy-section {
+            background: #e8f5e8;
+            border: 1px solid #b8e6b8;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .privacy-section h3 {
+            color: #2d5a2d;
+            margin-bottom: 10px;
+        }
+
+        .app-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .app-info-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .app-info-item strong {
+            color: #f97316;
+        }
+
+        @media (max-width: 600px) {
+            .app-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🍽️ Fasting</h1>
+            <p>Intermittent Fasting & Sleep Tracker — Build Healthy Habits Every Day</p>
+        </div>
+
+        <div class="card">
+            <h2>App Overview</h2>
+            <p>Fasting is a clean and intuitive health app designed to help users practice intermittent fasting (16:8 and other protocols) and improve sleep quality. Through smart timers, sleep detection, and scoring, Fasting makes wellness tracking simple and effective.</p>
+
+            <div class="app-info">
+                <div class="app-info-item">
+                    <strong>App Category:</strong> Health & Fitness
+                </div>
+                <div class="app-info-item">
+                    <strong>Target Users:</strong> Users who want to practice intermittent fasting and improve sleep health
+                </div>
+                <div class="app-info-item">
+                    <strong>Platform:</strong> iOS
+                </div>
+                <div class="app-info-item">
+                    <strong>Language:</strong> English
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Key Features</h2>
+            <ul class="feature-list">
+                <li>16:8 Intermittent Fasting Timer — Start, pause, and track your fasting window with ease</li>
+                <li>Customizable Fasting Protocols — Support for 16:8, 18:6, 20:4, and other popular plans</li>
+                <li>Sleep Detection — Automatically detect sleep based on device motion and usage patterns</li>
+                <li>Sleep Quality Scoring — Receive a daily sleep score with personalized insights</li>
+                <li>Progress Charts — View fasting streaks and sleep trends over time</li>
+                <li>Smart Notifications — Reminders to start fasting, break fast, and prepare for sleep</li>
+                <li>Local Data Storage — All health data stays on your device for complete privacy</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>How to Use</h2>
+            <h3>Step 1: Set Your Fasting Plan</h3>
+            <p>Choose your preferred fasting protocol (e.g. 16:8) and set your fasting start time. The app will guide you through your eating and fasting windows automatically.</p>
+
+            <h3>Step 2: Track Your Fast</h3>
+            <p>The live countdown timer shows your fasting progress. Receive milestone notifications and stay motivated throughout the day.</p>
+
+            <h3>Step 3: Monitor Your Sleep</h3>
+            <p>Place your iPhone nearby at bedtime. The app detects your sleep automatically and scores your sleep quality each morning based on duration and consistency.</p>
+
+            <h3>Step 4: Review Your Progress</h3>
+            <p>Check your fasting streaks and sleep scores in the progress section to stay on track with your wellness goals.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h3>Privacy Protection</h3>
+            <p>• All health data is stored locally on the user's device only, never uploaded to servers</p>
+            <p>• No personal identifying information is collected</p>
+            <p>• No third-party analytics or advertising SDKs included</p>
+            <p>• Users can delete all data at any time</p>
+        </div>
+
+        <div class="highlight">
+            <h3>Review Notes</h3>
+            <p>Fasting is a genuine health and wellness app focused on helping users build intermittent fasting habits and improve sleep quality through science-backed methods. The app interface is clean and functional, and contains no content that may violate App Store review guidelines.</p>
+        </div>
+
+        <div class="card">
+            <h2>Technical Features</h2>
+            <ul class="feature-list">
+                <li>Native iOS development with smooth, responsive performance</li>
+                <li>Core Data local database for secure on-device storage</li>
+                <li>Motion and usage-based sleep detection (no special hardware required)</li>
+                <li>Dark mode support for comfortable nighttime use</li>
+                <li>Adaptive to various screen sizes including iPhone and iPad</li>
+                <li>Works fully without a network connection</li>
+                <li>Complies with Apple Human Interface Guidelines</li>
+            </ul>
+        </div>
+
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p><strong>Developer:</strong> JiaBao Dai</p>
+            <p><strong>Email:</strong> 298030287@qq.com</p>
+            <p><strong>Version:</strong> 1.0</p>
+            <p><strong>Last Updated:</strong> 2025</p>
+        </div>
+
+        <div class="card">
+            <h2>Support & Feedback</h2>
+            <p>If you encounter any issues during use, or have any suggestions and feedback, please contact us through the following ways:</p>
+            <ul>
+                <li>Email: 298030287@qq.com</li>
+                <li>We will reply to your questions within 24 hours</li>
+                <li>Continuously improving the app to provide a better user experience</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
